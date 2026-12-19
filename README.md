@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Aman Yadav 👋</h1>
+<h1 align="center">Hi, I'm Aman Kumar 👋</h1>
 <p align="center">
   Flutter Developer | CSE Student at SISTec, Bhopal | Class of 2026
 </p>
