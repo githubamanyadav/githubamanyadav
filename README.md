@@ -11,8 +11,8 @@ architecture (MVVM) and GetX for state management. I connect them to
 Firebase and Spring Boot backends, and I enjoy turning real problems,
 like helping farmers with soil testing, into working apps.
 
-- 🔭 Currently building: *(add what you're working on)*
-- 🌱 Currently learning: *(for example, testing, CI/CD, Riverpod/BLoC)*
+- 🔭 Currently building: Publishing my Flutter app to the Google Play Store (now in closed testing)
+- 🌱 Currently learning: Play Console release workflow, app testing, and CI/CD
 - 🎯 Looking for: Flutter Developer internship / entry-level roles
 
 ---
@@ -46,5 +46,5 @@ test booking, sample tracking, and a recommendation engine.
 ---
 
 ### 📫 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](PASTE-YOUR-LINKEDIN-URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/aman-yadav-a77092328/))
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aman.yadav.cse@gmail.com)
