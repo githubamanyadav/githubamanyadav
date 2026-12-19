@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Aman Kumar 👋</h1>
+<h1 align="center">Hi, I'm Aman Yadav 👋</h1>
 <p align="center">
   Flutter Developer | CSE Student at SISTec, Bhopal | Class of 2026
 </p>
@@ -46,5 +46,5 @@ test booking, sample tracking, and a recommendation engine.
 ---
 
 ### 📫 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/aman-yadav-a77092328/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aman-yadav-a77092328/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aman.yadav.cse@gmail.com)
